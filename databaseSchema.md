@@ -1,3 +1,9 @@
+ - users
+create table test.users(
+id varchar(255) primary key,
+username varchar(255),
+password varchar(255));
+
  - comments
 
 create table test.comments( 
